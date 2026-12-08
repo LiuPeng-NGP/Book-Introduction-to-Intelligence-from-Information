@@ -12,7 +12,6 @@ That idea gives the book its structure. **Principles** explains how models learn
 
 The book is written for advanced undergraduates, graduate students, and engineers moving into research and development on large AI models. It assumes undergraduate-level mathematics and basic programming skills.
 
-[Read the PDF draft](Intelligence_from_Information.pdf)
 
 ## Table of Contents
 
